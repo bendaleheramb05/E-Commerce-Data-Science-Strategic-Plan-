@@ -116,7 +116,6 @@ Week-2/
 │
 ├── README.md
 ├── report/
-├── notebooks/
 ├── src/
 ├── outputs/
 └── data/
